@@ -1,0 +1,8 @@
+.godot/
+*.import
+__pycache__/
+build/
+*.apk
+*.keystore
+shots/
+tools/anatomy/out/
